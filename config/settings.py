@@ -1,0 +1,16 @@
+
+STOCKS = [
+    "RELIANCE.NS",
+    "HDFCBANK.NS",
+    "ICICIBANK.NS",
+    "INFY.NS",
+    "TCS.NS",
+    "ITC.NS",
+    "SBIN.NS",
+    "LT.NS",
+    "TATAMOTORS.NS",
+    "SUNPHARMA.NS"
+]
+
+START_DATE = "2016-11-25"
+END_DATE = "2026-11-26"
